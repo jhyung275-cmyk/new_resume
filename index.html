@@ -367,7 +367,13 @@ footer{
 /* ---------- Print / PDF ---------- */
 @media print{
   @page{size:A4;margin:14mm 13mm}
+  :root,html[data-theme="dark"],html[data-theme="light"]{
+    --bg:#ffffff;--surface:#ffffff;--surface-2:#f6f8fc;--ink:#111111;--ink-strong:#000000;
+    --muted:#444c58;--line:#cfd9e6;--navy:#0f2340;--accent:#12325c;--accent-soft:#eef3fb;
+    --shadow:none;--shadow-lg:none;
+  }
   html,body{background:#fff !important;color:#000 !important;font-size:10.5pt;line-height:1.55}
+  .jobs .section-head p.desc{display:none !important}
   .subnav,.hero-actions,.skip,.tag-now{display:none !important}
   .hero{
     background:#fff !important;color:#0f2340 !important;
