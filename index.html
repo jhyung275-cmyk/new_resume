@@ -218,6 +218,7 @@ tbody tr:last-child td{border-bottom:0}
 .job-tab:hover{border-color:var(--line-ink)}
 .job-tab .t-co{font-size:15px;font-weight:800;letter-spacing:-0.025em;line-height:1.35}
 .job-tab .t-meta{font-size:12px;font-weight:600;color:var(--muted-2);font-variant-numeric:tabular-nums;letter-spacing:-0.005em}
+.job-tab .co-short{display:none}
 .job-tab[aria-selected="true"]{background:var(--ink);border-color:var(--ink);color:#fff}
 .job-tab[aria-selected="true"] .t-meta{color:#CFCFCF}
 
@@ -375,7 +376,9 @@ footer{margin-top:64px;border-top:2px solid var(--line-ink);padding:32px 0 44px}
     min-height:54px;padding:9px 6px;gap:0;
     align-items:center;justify-content:center;text-align:center;
   }
-  .job-tab .t-co{font-size:12px;line-height:1.3;letter-spacing:-0.04em;white-space:normal}
+  .job-tab .t-co{font-size:12px;line-height:1.3;letter-spacing:-0.03em;white-space:nowrap}
+  .job-tab .co-full{display:none}
+  .job-tab .co-short{display:inline}
   .job-tab .t-meta{display:none}
 
   .job-head{padding:18px 18px 0;gap:8px;position:relative;align-items:flex-start}
@@ -668,15 +671,15 @@ footer{margin-top:64px;border-top:2px solid var(--line-ink);padding:32px 0 44px}
 
         <div class="job-tabs" role="tablist" aria-label="경력 선택">
           <button class="job-tab" type="button" role="tab" id="tab-kakao" aria-controls="job-kakao" aria-selected="true">
-            <span class="t-co">(주)카카오브이엑스</span>
+            <span class="t-co"><span class="co-full">(주)카카오브이엑스</span><span class="co-short">카카오브이엑스</span></span>
             <span class="t-meta">2026.01 ~ 재직 중</span>
           </button>
           <button class="job-tab" type="button" role="tab" id="tab-duzon" aria-controls="job-duzon" aria-selected="false">
-            <span class="t-co">더존비즈온</span>
+            <span class="t-co"><span class="co-full">더존비즈온</span><span class="co-short">더존비즈온</span></span>
             <span class="t-meta">2022.02 ~ 2025.12</span>
           </button>
           <button class="job-tab" type="button" role="tab" id="tab-jlk" aria-controls="job-jlk" aria-selected="false">
-            <span class="t-co">(주)제이엘케이</span>
+            <span class="t-co"><span class="co-full">(주)제이엘케이</span><span class="co-short">제이엘케이</span></span>
             <span class="t-meta">2020.10 ~ 2022.01</span>
           </button>
         </div>
