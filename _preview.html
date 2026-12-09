@@ -12,13 +12,21 @@
 </style>
 </head>
 <body>
-<iframe class="phone" id="phone" src="./index.html" title="모바일 미리보기"></iframe>
+<iframe class="phone" id="phone" title="모바일 미리보기"></iframe>
 <script>
   (function () {
     var f = document.getElementById("phone");
+    f.src = "./index.html?v=" + Date.now();
     f.addEventListener("load", function () {
       var h = location.hash.replace("#", "");
-      if (h) { try { f.contentWindow.location.hash = h; } catch (e) {} }
+      if (!h) return;
+      try {
+        var el = f.contentDocument.getElementById(h);
+        if (el) {
+          var y = el.getBoundingClientRect().top + f.contentWindow.pageYOffset - 56;
+          f.contentWindow.scrollTo(0, Math.max(y, 0));
+        }
+      } catch (e) {}
     });
   })();
 </script>
