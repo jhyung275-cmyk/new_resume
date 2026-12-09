@@ -1,0 +1,827 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>김주형 | 플랫폼 운영 · PMO · 서비스 기획 포트폴리오</title>
+<meta name="description" content="6년 차 김주형의 웹 이력서. B2C 플랫폼 운영·정산, SI·솔루션 PMO, 대규모 프로젝트 리딩 경험을 정리한 포트폴리오입니다.">
+<meta name="author" content="김주형">
+<meta name="theme-color" content="#0f2340">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="김주형 | 플랫폼 운영 · PMO · 서비스 기획 포트폴리오">
+<meta property="og:description" content="6년 차 · B2C 플랫폼 운영 · PMO · IT 솔루션 컨설팅/기획. 카카오골프예약 플랫폼 운영·정산, 외주 10개사+ 산출물 100건+ 검수(지연 패널티 0건), 26개 AI 데이터 바우처 프로젝트 총괄 PM.">
+<meta property="og:url" content="https://jhyung275-cmyk.github.io/new_resume/">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:site_name" content="김주형 포트폴리오">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="김주형 | 플랫폼 운영 · PMO · 서비스 기획 포트폴리오">
+<meta name="twitter:description" content="6년 차 · B2C 플랫폼 운영 · PMO · IT 솔루션 컨설팅/기획">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f2340'/%3E%3Ctext x='32' y='44' font-family='-apple-system,BlinkMacSystemFont,sans-serif' font-size='34' font-weight='700' fill='%23ffffff' text-anchor='middle'%3E%EA%B9%80%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>
+:root{
+  --bg:#f3f5f9;
+  --surface:#ffffff;
+  --surface-2:#f8fafd;
+  --ink:#0e1a2b;
+  --ink-strong:#071223;
+  --muted:#5a6b80;
+  --line:#e2e8f1;
+  --navy:#0f2340;
+  --navy-2:#1b3f6e;
+  --accent:#2f6fd0;
+  --accent-soft:#eaf1fc;
+  --gold:#f5c84c;
+  --radius:18px;
+  --shadow:0 1px 2px rgba(16,30,54,.04),0 8px 24px rgba(16,30,54,.06);
+  --shadow-lg:0 2px 6px rgba(16,30,54,.06),0 18px 48px rgba(16,30,54,.10);
+}
+html[data-theme="dark"]{
+  --bg:#0a111d;
+  --surface:#111b2b;
+  --surface-2:#0e1725;
+  --ink:#e7eef9;
+  --ink-strong:#f4f8ff;
+  --muted:#9aabc2;
+  --line:#22304a;
+  --navy:#0d1a2d;
+  --navy-2:#17304f;
+  --accent:#7fb0f0;
+  --accent-soft:#17243a;
+  --gold:#f5c84c;
+  --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.35);
+  --shadow-lg:0 2px 6px rgba(0,0,0,.35),0 18px 48px rgba(0,0,0,.45);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{
+  margin:0;
+  background:var(--bg);
+  color:var(--ink);
+  font-family:"Pretendard Variable",Pretendard,-apple-system,BlinkMacSystemFont,system-ui,Roboto,"Helvetica Neue","Segoe UI","Apple SD Gothic Neo","Noto Sans KR",sans-serif;
+  font-size:16px;
+  line-height:1.68;
+  letter-spacing:-0.01em;
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+  word-break:keep-all;
+  overflow-wrap:break-word;
+}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{width:min(1080px,calc(100% - 40px));margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--navy);color:#fff;padding:10px 16px;border-radius:0 0 10px 0;z-index:100}
+.skip:focus{left:0}
+
+/* ---------- Hero ---------- */
+.hero{
+  position:relative;
+  color:#eaf1fb;
+  background:linear-gradient(155deg,#0f2340 0%,#173a67 58%,#1e4a80 100%);
+  overflow:hidden;
+  border-bottom:1px solid rgba(255,255,255,.06);
+}
+.hero::after{
+  content:"";
+  position:absolute;inset:auto -120px -180px auto;
+  width:520px;height:520px;border-radius:50%;
+  background:radial-gradient(circle at 30% 30%,rgba(120,170,255,.30),rgba(120,170,255,0) 68%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:1;
+  display:grid;grid-template-columns:minmax(0,1.55fr) minmax(260px,.85fr);
+  gap:44px;align-items:center;
+  padding:64px 0 56px;
+}
+.eyebrow{
+  margin:0 0 14px;font-size:13px;font-weight:700;letter-spacing:.14em;
+  color:#9cc2f5;text-transform:uppercase;
+}
+.hero h1{
+  margin:0;font-size:clamp(38px,5.2vw,54px);line-height:1.12;
+  font-weight:800;letter-spacing:-0.035em;color:#fff;
+}
+.hero h1 span{font-weight:600;font-size:.52em;color:#a9c8f0;letter-spacing:-0.01em;margin-left:12px;vertical-align:2px}
+.hero .lead{
+  margin:14px 0 0;font-size:clamp(16px,1.6vw,19px);font-weight:600;color:#dce9fb;letter-spacing:-0.015em;
+}
+.hero .note{
+  margin:12px 0 0;max-width:56ch;font-size:15px;line-height:1.75;color:#b9cdea;
+}
+.hero .note b{color:#fff;font-weight:700}
+.contact-row{margin:26px 0 0;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.contact-pill{
+  display:inline-flex;align-items:center;gap:8px;
+  padding:11px 16px;border-radius:999px;
+  background:rgba(255,255,255,.10);
+  border:1px solid rgba(255,255,255,.18);
+  color:#fff;font-size:14.5px;font-weight:600;letter-spacing:-0.005em;
+  transition:background .18s ease,border-color .18s ease,transform .18s ease;
+}
+.contact-pill:hover{background:rgba(255,255,255,.18);border-color:rgba(255,255,255,.34);text-decoration:none;transform:translateY(-1px)}
+.contact-pill svg{width:16px;height:16px;flex:none;opacity:.9}
+.hero-actions{position:absolute;top:22px;right:0;z-index:2;display:flex;gap:8px}
+.icon-btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:7px;
+  height:38px;padding:0 13px;border-radius:10px;cursor:pointer;
+  background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.20);
+  color:#fff;font-family:inherit;font-size:13px;font-weight:600;
+  transition:background .18s ease;
+}
+.icon-btn:hover{background:rgba(255,255,255,.20)}
+.icon-btn svg{width:15px;height:15px}
+.stats{display:grid;gap:12px}
+.stat{
+  background:rgba(255,255,255,.07);
+  border:1px solid rgba(255,255,255,.14);
+  border-radius:14px;padding:14px 16px;
+  backdrop-filter:blur(2px);
+}
+.stat b{display:block;font-size:24px;font-weight:800;line-height:1.2;color:#fff;letter-spacing:-0.02em}
+.stat b em{font-style:normal;font-size:14px;font-weight:700;color:#a9c8f0;margin-left:3px}
+.stat span{display:block;margin-top:3px;font-size:12.5px;color:#a9c8f0;letter-spacing:-0.005em}
+
+/* ---------- Sticky nav ---------- */
+.subnav{
+  position:sticky;top:0;z-index:20;
+  background:color-mix(in srgb,var(--surface) 88%,transparent);
+  backdrop-filter:saturate(180%) blur(12px);
+  -webkit-backdrop-filter:saturate(180%) blur(12px);
+  border-bottom:1px solid var(--line);
+}
+.subnav ul{
+  display:flex;gap:4px;margin:0;padding:0;list-style:none;
+  overflow-x:auto;scrollbar-width:none;
+}
+.subnav ul::-webkit-scrollbar{display:none}
+.subnav a{
+  display:block;padding:14px 14px;font-size:14px;font-weight:600;color:var(--muted);
+  white-space:nowrap;border-bottom:2px solid transparent;
+}
+.subnav a:hover{color:var(--ink);text-decoration:none;border-bottom-color:var(--line)}
+.subnav a.is-active{color:var(--accent);border-bottom-color:var(--accent)}
+
+/* ---------- Sections ---------- */
+main{display:block;padding-bottom:24px}
+.section{padding:56px 0 8px}
+.section + .section{border-top:1px solid var(--line);margin-top:48px}
+.section-head{margin:0 0 26px}
+.section-kicker{
+  margin:0 0 8px;font-size:12px;font-weight:800;letter-spacing:.16em;
+  color:var(--accent);text-transform:uppercase;
+}
+.section h2{
+  margin:0;font-size:clamp(22px,2.4vw,27px);font-weight:800;
+  letter-spacing:-0.03em;color:var(--ink-strong);line-height:1.3;
+}
+.section-head p.desc{margin:9px 0 0;color:var(--muted);font-size:14.5px}
+
+/* ---------- Strength cards ---------- */
+.cards-3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.card{
+  background:var(--surface);
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  padding:24px;
+  box-shadow:var(--shadow);
+}
+.card .num{
+  display:inline-flex;align-items:center;justify-content:center;
+  width:30px;height:30px;border-radius:9px;
+  background:var(--accent-soft);color:var(--accent);
+  font-size:13px;font-weight:800;letter-spacing:0;
+  margin-bottom:14px;
+}
+.card h3{margin:0 0 8px;font-size:16.5px;font-weight:700;letter-spacing:-0.02em;color:var(--ink-strong);line-height:1.4}
+.card p{margin:0;font-size:14px;color:var(--muted);line-height:1.72}
+.card .metric{margin-top:12px;padding-top:12px;border-top:1px dashed var(--line);font-size:13px;font-weight:700;color:var(--accent)}
+.card .metric b{font-weight:800}
+
+/* ---------- Skills ---------- */
+.skill-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.skill-block{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px 24px;box-shadow:var(--shadow)}
+.skill-block h3{margin:0 0 14px;font-size:13px;font-weight:800;letter-spacing:.1em;color:var(--muted);text-transform:uppercase}
+.badges{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.badge{
+  display:inline-flex;align-items:center;
+  padding:7px 12px;border-radius:8px;
+  background:var(--surface-2);border:1px solid var(--line);
+  font-size:13.5px;font-weight:600;color:var(--ink);letter-spacing:-0.01em;
+}
+.badge.tool{background:var(--accent-soft);border-color:transparent;color:var(--accent);font-weight:700}
+
+/* ---------- Timeline ---------- */
+.timeline{list-style:none;margin:0;padding:0 0 0 26px;position:relative}
+.timeline::before{
+  content:"";position:absolute;left:5px;top:8px;bottom:8px;width:2px;
+  background:linear-gradient(180deg,var(--accent),color-mix(in srgb,var(--accent) 20%,var(--line)));
+  border-radius:2px;opacity:.45;
+}
+.tl-item{position:relative;padding:0 0 26px}
+.tl-item:last-child{padding-bottom:0}
+.tl-item::before{
+  content:"";position:absolute;left:-26px;top:7px;width:12px;height:12px;border-radius:50%;
+  background:var(--surface);border:2.5px solid var(--accent);
+}
+.tl-item.current::before{background:var(--accent);box-shadow:0 0 0 4px color-mix(in srgb,var(--accent) 16%,transparent)}
+.tl-top{display:flex;flex-wrap:wrap;align-items:baseline;gap:8px 12px;margin-bottom:4px}
+.tl-top strong{font-size:16.5px;font-weight:800;color:var(--ink-strong);letter-spacing:-0.02em}
+.tl-period{font-size:13px;font-weight:600;color:var(--muted);font-variant-numeric:tabular-nums}
+.tl-role{font-size:14px;color:var(--muted);margin:0 0 6px}
+.tl-desc{margin:0;font-size:14px;color:var(--ink);line-height:1.7}
+.tag-now{
+  display:inline-flex;align-items:center;gap:5px;
+  font-size:11.5px;font-weight:800;letter-spacing:.02em;
+  color:#0b6b3a;background:#e3f8ec;border-radius:6px;padding:3px 8px;
+}
+html[data-theme="dark"] .tag-now{color:#7ff0b0;background:rgba(52,199,123,.16)}
+.tag-now::before{content:"";width:6px;height:6px;border-radius:50%;background:#19a45c}
+
+/* ---------- Career detail tabs ---------- */
+.jobs{margin-top:34px}
+.job-tabs{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;
+  margin:0 0 18px;padding:0;list-style:none;
+}
+.tab{
+  width:100%;text-align:left;cursor:pointer;
+  display:flex;flex-direction:column;gap:3px;
+  padding:14px 16px;border-radius:12px;
+  background:var(--surface);border:1px solid var(--line);
+  font-family:inherit;color:var(--ink);
+  transition:border-color .18s ease,background .18s ease,box-shadow .18s ease,transform .18s ease;
+}
+.tab:hover{border-color:color-mix(in srgb,var(--accent) 40%,var(--line));transform:translateY(-1px)}
+.tab[aria-selected="true"]{
+  background:var(--surface);border-color:var(--accent);
+  box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 14%,transparent),var(--shadow);
+}
+.tab .t-co{font-size:15px;font-weight:800;letter-spacing:-0.02em;color:var(--ink-strong);line-height:1.35}
+.tab .t-meta{font-size:12.5px;font-weight:600;color:var(--muted);font-variant-numeric:tabular-nums}
+.tab[aria-selected="true"] .t-meta{color:var(--accent)}
+.panel[hidden]{display:none}
+.job-card{
+  background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);
+  padding:30px 32px;box-shadow:var(--shadow-lg);
+  border-top:3px solid var(--accent);
+}
+.job-card.is-kakao{border-top-color:#f5c84c}
+.job-card.is-duzon{border-top-color:#2f6fd0}
+.job-card.is-jlk{border-top-color:#12a594}
+.job-head{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 20px;align-items:flex-start;margin-bottom:6px}
+.job-head h3{margin:0;font-size:20px;font-weight:800;letter-spacing:-0.03em;color:var(--ink-strong);line-height:1.35}
+.job-role{margin:4px 0 0;font-size:14px;font-weight:600;color:var(--muted)}
+.job-meta{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:13.5px;font-weight:600;color:var(--muted);font-variant-numeric:tabular-nums;padding-top:4px}
+.job-intro{
+  margin:16px 0 22px;padding:16px 18px;border-radius:12px;
+  background:var(--surface-2);border:1px solid var(--line);
+  font-size:14.5px;line-height:1.75;color:var(--ink);
+}
+.job-intro b{color:var(--ink-strong);font-weight:700}
+.job-body h4{
+  margin:22px 0 10px;font-size:13px;font-weight:800;letter-spacing:.08em;
+  color:var(--accent);text-transform:uppercase;
+}
+.job-body h4:first-child{margin-top:0}
+.job-body h4 .h4-period{font-weight:700;letter-spacing:0;text-transform:none;color:var(--muted);font-size:12.5px;margin-left:8px;font-variant-numeric:tabular-nums}
+.bullets{margin:0;padding:0;list-style:none}
+.bullets li{position:relative;padding-left:18px;margin-bottom:9px;font-size:14.5px;line-height:1.72;color:var(--ink)}
+.bullets li:last-child{margin-bottom:0}
+.bullets li::before{
+  content:"";position:absolute;left:2px;top:10px;width:6px;height:6px;border-radius:2px;
+  background:color-mix(in srgb,var(--accent) 55%,var(--line));transform:rotate(45deg);
+}
+.bullets b,.job-body b{font-weight:700;color:var(--ink-strong)}
+.hl{background:linear-gradient(transparent 62%,color-mix(in srgb,var(--gold) 55%,transparent) 62%);font-weight:700;color:var(--ink-strong);padding:0 1px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0;padding:0;list-style:none}
+.chips li{
+  padding:7px 12px;border-radius:999px;font-size:13px;font-weight:600;
+  background:var(--surface-2);border:1px solid var(--line);color:var(--ink);
+}
+
+/* ---------- Education table ---------- */
+.table-wrap{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden}
+table{width:100%;border-collapse:collapse;font-size:14px}
+caption{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+th,td{padding:15px 20px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+thead th{
+  background:var(--surface-2);font-size:12px;font-weight:800;letter-spacing:.08em;
+  color:var(--muted);text-transform:uppercase;white-space:nowrap;
+}
+tbody tr:last-child td{border-bottom:0}
+td:first-child{font-weight:700;color:var(--ink-strong);white-space:nowrap}
+td:last-child{color:var(--muted);font-variant-numeric:tabular-nums;white-space:nowrap;font-size:13.5px}
+.sub{display:block;font-size:12.5px;color:var(--muted);font-weight:500;margin-top:2px}
+
+/* ---------- Footer ---------- */
+footer{
+  margin-top:64px;border-top:1px solid var(--line);
+  background:var(--surface-2);padding:34px 0 44px;
+}
+.foot-inner{display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between;align-items:center}
+.foot-name{font-size:15px;font-weight:800;color:var(--ink-strong);letter-spacing:-0.02em}
+.foot-name span{font-weight:500;color:var(--muted);margin-left:8px;letter-spacing:-0.01em}
+.foot-contact{display:flex;flex-wrap:wrap;gap:16px;font-size:13.5px;color:var(--muted)}
+.foot-contact a{font-weight:600}
+.foot-note{width:100%;margin:6px 0 0;font-size:12px;color:var(--muted);opacity:.85}
+
+/* ---------- Responsive ---------- */
+@media (max-width:900px){
+  .hero-inner{grid-template-columns:1fr;gap:30px;padding:54px 0 46px}
+  .stats{grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+  .stat{padding:12px 14px}
+  .stat b{font-size:20px}
+  .stat span{font-size:11.5px}
+  .cards-3{grid-template-columns:1fr}
+  .skill-grid{grid-template-columns:1fr}
+  .job-tabs{grid-template-columns:1fr}
+  .tab{flex-direction:row;align-items:baseline;justify-content:space-between;gap:10px}
+}
+@media (max-width:640px){
+  .wrap{width:calc(100% - 32px)}
+  .section{padding:42px 0 6px}
+  .section + .section{margin-top:36px}
+  .hero-actions{top:14px;right:0;gap:6px}
+  .icon-btn span{display:none}
+  .icon-btn{width:36px;height:36px;padding:0}
+  .stats{grid-template-columns:1fr 1fr}
+  .stat:first-child{grid-column:1 / -1}
+  .job-card{padding:22px 20px;border-radius:14px}
+  .job-head h3{font-size:18px}
+  th,td{padding:12px 14px}
+  thead{display:none}
+  tbody tr{display:block;border-bottom:1px solid var(--line)}
+  tbody tr:last-child{border-bottom:0}
+  tbody td{display:block;border:0;padding:0 16px}
+  tbody td:first-child{padding-top:14px;font-size:12px;letter-spacing:.04em;color:var(--accent);text-transform:uppercase}
+  tbody td:nth-child(2){padding-top:4px;padding-bottom:14px}
+  tbody td:last-child{padding-bottom:0;font-size:12.5px}
+  tbody td:last-child:not(:empty){padding-top:0}
+  tbody td:last-child{padding-bottom:14px}
+  .foot-inner{flex-direction:column;align-items:flex-start}
+}
+
+/* ---------- Print / PDF ---------- */
+@media print{
+  @page{size:A4;margin:14mm 13mm}
+  html,body{background:#fff !important;color:#000 !important;font-size:10.5pt;line-height:1.55}
+  .subnav,.hero-actions,.skip,.tag-now{display:none !important}
+  .hero{
+    background:#fff !important;color:#0f2340 !important;
+    border-bottom:2px solid #0f2340;border-radius:0;
+  }
+  .hero::after{display:none}
+  .hero-inner{display:block;padding:0 0 14px}
+  .hero h1{color:#0f2340 !important;font-size:26pt}
+  .hero h1 span{color:#41597c !important}
+  .hero .lead{color:#12325c !important;font-size:12pt;margin-top:6px}
+  .hero .note{color:#333 !important;font-size:9.8pt;max-width:none}
+  .contact-row{margin-top:10px}
+  .contact-pill{background:#fff !important;border:1px solid #9fb3cf !important;color:#12325c !important;padding:5px 10px;font-size:9.5pt}
+  .stats{grid-template-columns:repeat(4,1fr) !important;gap:6px;margin-top:12px}
+  .stat{background:#f5f7fb !important;border:1px solid #cfd9e6 !important;padding:7px 9px}
+  .stat b{color:#0f2340 !important;font-size:13pt}
+  .stat span{color:#41597c !important;font-size:7.6pt}
+  .section{padding:16px 0 0}
+  .section + .section{margin-top:12px;padding-top:14px}
+  .section-head{margin-bottom:10px}
+  .section h2{font-size:14pt}
+  .section-kicker{font-size:7.6pt}
+  .cards-3{grid-template-columns:repeat(3,1fr);gap:8px}
+  .card,.skill-block,.table-wrap{box-shadow:none !important;border:1px solid #cfd9e6 !important;background:#fff !important;padding:10px 12px;border-radius:8px}
+  .card h3{font-size:10pt}
+  .card p,.card .metric{font-size:8.6pt;color:#333 !important}
+  .badge{background:#fff !important;border:1px solid #cfd9e6 !important;color:#222 !important;font-size:8.6pt;padding:3px 7px}
+  .badge.tool{background:#eef3fb !important;color:#12325c !important}
+  .job-tabs{display:none !important}
+  .panel[hidden]{display:block !important}
+  .job-card{box-shadow:none !important;border:1px solid #cfd9e6 !important;border-radius:8px;padding:14px 16px;margin-bottom:10px;break-inside:avoid;page-break-inside:avoid}
+  .jobs{margin-top:12px}
+  .job-head h3{font-size:12pt}
+  .job-intro{background:#f5f7fb !important;border:1px solid #dbe3ee !important;font-size:9.2pt}
+  .bullets li{font-size:9.2pt;margin-bottom:4px}
+  .timeline{break-inside:avoid}
+  .tl-item{padding-bottom:12px}
+  .chips li{font-size:8.4pt;padding:3px 8px}
+  footer{background:#fff !important;border-top:1px solid #cfd9e6;padding:10px 0 0;margin-top:16px}
+  .foot-name,.foot-contact a{color:#0f2340 !important}
+  body{letter-spacing:0}
+  a{color:#0f2340 !important;text-decoration:none}
+  .hl{background:none !important;font-weight:700}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important;scroll-behavior:auto !important}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">본문 바로가기</a>
+
+<header class="hero">
+  <div class="wrap" style="position:relative">
+    <div class="hero-actions">
+      <button type="button" class="icon-btn" id="printBtn" aria-label="인쇄 또는 PDF로 저장">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 6 2 18 2 18 9"></polyline><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path><rect x="6" y="14" width="12" height="8"></rect></svg>
+        <span>인쇄 · PDF</span>
+      </button>
+      <button type="button" class="icon-btn" id="themeBtn" aria-label="라이트/다크 모드 전환" aria-pressed="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" id="themeIcon"><circle cx="12" cy="12" r="4.2"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg>
+        <span>테마</span>
+      </button>
+    </div>
+
+    <div class="hero-inner">
+      <div>
+        <p class="eyebrow">Platform Operations · PMO · Service Planning</p>
+        <h1>김주형<span>Kim Juhyeong</span></h1>
+        <p class="lead">6년 차 · B2C 플랫폼 운영 · PMO · IT 솔루션 컨설팅/기획</p>
+        <p class="note">플랫폼 운영과 정산, SI·솔루션 PMO, 다수 프로젝트 리딩을 함께 경험하며 <b>프로세스를 세우고 끝까지 완수하는 일</b>을 해왔습니다.</p>
+        <div class="contact-row">
+          <a class="contact-pill" href="mailto:jhgeem95@gmail.com" aria-label="이메일 보내기 jhgeem95@gmail.com">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"></rect><path d="m22 6-10 7L2 6"></path></svg>
+            jhgeem95@gmail.com
+          </a>
+          <span class="contact-pill" aria-label="희망 직무">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="7" width="20" height="14" rx="2"></rect><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"></path></svg>
+            희망 직무 · 플랫폼 운영 / PMO / 서비스 기획(PL·PM·PO)
+          </span>
+        </div>
+      </div>
+
+      <aside class="stats" aria-label="핵심 지표">
+        <div class="stat"><b>6<em>년 차</em></b><span>B2C 플랫폼 운영 · PMO · 기획</span></div>
+        <div class="stat"><b>26<em>개</em></b><span>AI 데이터 바우처 프로젝트 총괄 PM</span></div>
+        <div class="stat"><b>100<em>건+</em></b><span>외주 개발 산출물 검수 · 지연 패널티 0건</span></div>
+        <div class="stat"><b>7<em>일 → 3일</em></b><span>JIRA 프로세스 개선으로 기술지원 리드타임 단축</span></div>
+      </aside>
+    </div>
+  </div>
+</header>
+
+<nav class="subnav" aria-label="페이지 목차">
+  <div class="wrap">
+    <ul>
+      <li><a href="#strengths">핵심 역량</a></li>
+      <li><a href="#skills">툴 · 자격증</a></li>
+      <li><a href="#career">경력 요약</a></li>
+      <li><a href="#portfolio">경력별 상세</a></li>
+      <li><a href="#education">학력 · 교육</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main id="main">
+  <div class="wrap">
+
+    <!-- 핵심 역량 -->
+    <section class="section" id="strengths" aria-labelledby="strengths-h">
+      <div class="section-head">
+        <p class="section-kicker">Core Strengths</p>
+        <h2 id="strengths-h">핵심 역량</h2>
+        <p class="desc">운영의 안정성, 프로젝트의 일정·품질, 다수 과제의 동시 진행 — 세 가지를 각기 다른 조직에서 실제로 완수해 온 경험입니다.</p>
+      </div>
+      <div class="cards-3">
+        <article class="card">
+          <span class="num">01</span>
+          <h3>B2C 플랫폼 운영 &amp; 정산</h3>
+          <p>카카오골프예약 B2C 플랫폼의 서비스 운영과 이슈 대응, 운영 정책 관리를 담당합니다. 제휴 파트너사(골프장) 정기 정산과 매출 데이터 관리, 그린피·예약 운영 기준 정보 갱신으로 데이터 정합성을 유지합니다.</p>
+          <p class="metric">파트너사 정산 정확도 확보 · 운영 데이터 기반 개선안 도출</p>
+        </article>
+        <article class="card">
+          <span class="num">02</span>
+          <h3>SI · 솔루션 PMO &amp; 프로세스 개선</h3>
+          <p>외주 10개사 이상의 인력·산출물을 관리하고 6개월간 100건 이상의 개발 산출물을 검수했습니다. 검수 가이드를 체계화해 하도급법상 지연 패널티 0건을 유지했고, JIRA 접수 모듈을 정비해 소통 리드타임을 줄였습니다.</p>
+          <p class="metric">기술지원 리드타임 <b>약 7일 → 약 3일</b> · 지연 패널티 <b>0건</b></p>
+        </article>
+        <article class="card">
+          <span class="num">03</span>
+          <h3>대규모 프로젝트 리딩</h3>
+          <p>6개월간 매출 20억 내외 규모의 26개 AI 데이터 가공·API 개발 프로젝트를 총괄 PM으로 수행했습니다. 고객사·개발팀·크라우드워커·외주사 사이의 커뮤니케이션을 총괄하고, 통합 관리 시트로 일정·예산·리소스·품질을 관리했습니다.</p>
+          <p class="metric">26개 프로젝트 <b>지연 없이 완수</b></p>
+        </article>
+      </div>
+    </section>
+
+    <!-- 툴 · 자격증 -->
+    <section class="section" id="skills" aria-labelledby="skills-h">
+      <div class="section-head">
+        <p class="section-kicker">Tools &amp; Certificates</p>
+        <h2 id="skills-h">주요 툴 · 자격증</h2>
+      </div>
+      <div class="skill-grid">
+        <div class="skill-block">
+          <h3>Tools</h3>
+          <ul class="badges">
+            <li class="badge tool">Jira</li>
+            <li class="badge tool">Confluence</li>
+            <li class="badge tool">Google Sheets</li>
+            <li class="badge tool">Excel</li>
+            <li class="badge tool">PowerPoint</li>
+          </ul>
+        </div>
+        <div class="skill-block">
+          <h3>Certificates</h3>
+          <ul class="badges">
+            <li class="badge">AIBT (AI 비즈니스 활용능력) 2급</li>
+            <li class="badge">AI-POT (AI프롬프트활용능력) 2급</li>
+            <li class="badge">인공지능(AI)전문가 1급</li>
+            <li class="badge">ERP인사정보관리사 2급</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 경력 요약 -->
+    <section class="section" id="career" aria-labelledby="career-h">
+      <div class="section-head">
+        <p class="section-kicker">Career Summary</p>
+        <h2 id="career-h">경력 요약</h2>
+        <p class="desc">2020.10부터 현재까지, 운영 · PMO · 프로젝트 총괄을 순차적으로 확장해 왔습니다.</p>
+      </div>
+      <ol class="timeline">
+        <li class="tl-item current">
+          <div class="tl-top">
+            <strong>(주)카카오브이엑스</strong>
+            <span class="tag-now">재직 중</span>
+            <span class="tl-period">2026.01 ~ 현재</span>
+          </div>
+          <p class="tl-role">골프플랫폼운영팀 · 팀원</p>
+          <p class="tl-desc">카카오골프예약 B2C 플랫폼 운영·이슈 대응, 파트너사(골프장) 정산 및 매출 관리</p>
+        </li>
+        <li class="tl-item">
+          <div class="tl-top">
+            <strong>더존비즈온</strong>
+            <span class="tl-period">2022.02 ~ 2025.12 · 3년 11개월</span>
+          </div>
+          <p class="tl-role">FoEX운영/커스텀개발팀 · 사원</p>
+          <p class="tl-desc">외주 10개사+ / 산출물 100건+ 검수(지연 패널티 0건), JIRA 프로세스 개선으로 리드타임 7일 → 약 3일</p>
+        </li>
+        <li class="tl-item">
+          <div class="tl-top">
+            <strong>(주)제이엘케이</strong>
+            <span class="tl-period">2020.10 ~ 2022.01 · 1년 4개월</span>
+          </div>
+          <p class="tl-role">R&amp;D지원팀 · 사원</p>
+          <p class="tl-desc">6개월간 매출 20억 내외 규모 26개 AI 데이터 바우처 프로젝트 PM 총괄 완수</p>
+        </li>
+      </ol>
+
+      <!-- 경력별 상세 -->
+      <div class="jobs" id="portfolio">
+        <div class="section-head" style="margin-top:44px">
+          <p class="section-kicker">Experience Detail</p>
+          <h2>경력별 상세 포트폴리오</h2>
+          <p class="desc">회사를 선택하면 해당 경력의 상세 내용이 펼쳐집니다. 인쇄·PDF 저장 시에는 세 건 모두 이어서 출력됩니다.</p>
+        </div>
+
+        <div class="job-tabs" role="tablist" aria-label="경력 선택">
+          <button class="tab" role="tab" id="tab-kakao" aria-controls="panel-kakao" aria-selected="true" tabindex="0">
+            <span class="t-co">(주)카카오브이엑스</span>
+            <span class="t-meta">2026.01 ~ 재직 중</span>
+          </button>
+          <button class="tab" role="tab" id="tab-duzon" aria-controls="panel-duzon" aria-selected="false" tabindex="-1">
+            <span class="t-co">더존비즈온</span>
+            <span class="t-meta">2022.02 ~ 2025.12</span>
+          </button>
+          <button class="tab" role="tab" id="tab-jlk" aria-controls="panel-jlk" aria-selected="false" tabindex="-1">
+            <span class="t-co">(주)제이엘케이</span>
+            <span class="t-meta">2020.10 ~ 2022.01</span>
+          </button>
+        </div>
+
+        <!-- 카카오브이엑스 -->
+        <div class="panel" id="panel-kakao" role="tabpanel" aria-labelledby="tab-kakao" tabindex="0">
+          <article class="job-card is-kakao">
+            <div class="job-head">
+              <div>
+                <h3>(주)카카오브이엑스</h3>
+                <p class="job-role">골프플랫폼운영팀 · 팀원</p>
+              </div>
+              <div class="job-meta"><span class="tag-now">재직 중</span><span>2026.01 ~ 현재</span></div>
+            </div>
+            <p class="job-intro">카카오골프예약 B2C 플랫폼을 운영하며 <b>파트너사(골프장) 정산과 매출 관리</b>, <b>운영 정보 정합성 관리</b>, <b>운영 데이터 기반 서비스 개선</b>을 담당하고 있습니다.</p>
+            <div class="job-body">
+              <h4>주요 업무</h4>
+              <ul class="bullets">
+                <li>카카오골프예약 <b>B2C 플랫폼 서비스 운영 및 이슈 대응</b>, 운영 정책 관리</li>
+                <li>제휴 <b>파트너사(골프장) 정기 정산</b> 및 매출 데이터 관리, 정산 정확도 확보</li>
+                <li>골프장 <b>그린피 및 예약 운영 기준 정보 입력·갱신</b> 관리로 데이터 정합성 유지</li>
+                <li><b>운영 데이터·이용 지표 분석</b> 기반 서비스 개선 포인트 도출 및 유관 부서 협업</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+
+        <!-- 더존비즈온 -->
+        <div class="panel" id="panel-duzon" role="tabpanel" aria-labelledby="tab-duzon" tabindex="0" hidden>
+          <article class="job-card is-duzon">
+            <div class="job-head">
+              <div>
+                <h3>더존비즈온</h3>
+                <p class="job-role">FoEX운영/커스텀개발팀 · 사원</p>
+              </div>
+              <div class="job-meta"><span>2022.02 ~ 2025.12</span><span>3년 11개월</span></div>
+            </div>
+            <p class="job-intro"><b>IT 솔루션 컨설팅</b>(2022.11 ~ 2025.12)과 <b>전용개발 PMO</b>(2022.02 ~ 2022.10) 두 영역을 수행했습니다.</p>
+            <div class="job-body">
+              <h4>파트 1 · IT 솔루션 컨설팅<span class="h4-period">2022.11 ~ 2025.12</span></h4>
+              <ul class="bullets">
+                <li><b>신 구축방법론 파일럿 조직</b> 발령 — 전사 확산 전략 수립 및 계약 구분·담당자별 가이드 배포</li>
+                <li>신 구축방법론 기반 <b>내부 비용관리 관리시트</b> 제작</li>
+                <li>회원가입 단계 <b>기간 통제 검증 로직 프로세스</b> 추가 설계</li>
+                <li><b>내부 교육 예약 시스템</b> 운영 및 고도화 개발 PM · 화면 기획·스토리보드 작성 병행 <span class="hl">(운영 효율 20% 이상 향상)</span></li>
+                <li>솔루션 내 <b>그룹웨어(UC) 영역 고객사 구축 교육</b> 및 업무 프로세스 컨설팅</li>
+              </ul>
+              <h4>파트 2 · 전용개발 PMO<span class="h4-period">2022.02 ~ 2022.10</span></h4>
+              <ul class="bullets">
+                <li>약 <b>10개사 이상 외주사</b> 인력·산출물 관리, 6개월간 <b>100건 이상 개발 산출물</b> 검수 및 유지보수 이력 관리 — 체계화된 검수 가이드로 <span class="hl">하도급법 10일 이상 지연 패널티 0건</span></li>
+                <li><b>JIRA 프로젝트 개설 및 접수 모듈 체계화</b> — 외주 기술지원 소통 리드타임 <span class="hl">약 7일 → 약 3일 단축</span></li>
+                <li><b>10억 규모 대형 프로젝트 총괄 PM 보조(PMO)</b> — 파트별 진행 현황 취합 · 품질 관리 · 종료보고서 작성</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+
+        <!-- 제이엘케이 -->
+        <div class="panel" id="panel-jlk" role="tabpanel" aria-labelledby="tab-jlk" tabindex="0" hidden>
+          <article class="job-card is-jlk">
+            <div class="job-head">
+              <div>
+                <h3>(주)제이엘케이</h3>
+                <p class="job-role">R&amp;D지원팀 · 사원</p>
+              </div>
+              <div class="job-meta"><span>2020.10 ~ 2022.01</span><span>1년 4개월</span></div>
+            </div>
+            <p class="job-intro">6개월간 <b>매출 약 20억 내외 규모, 26개 AI 데이터 가공·API 개발 프로젝트</b>를 총괄 PM으로 수행하며 지연 없이 완수했습니다.</p>
+            <div class="job-body">
+              <h4>주요 역할</h4>
+              <ul class="bullets">
+                <li>26개 프로젝트 <b>킥오프·기술 미팅 리드</b></li>
+                <li><b>고객사 · 개발팀 · 크라우드워커 · 외주사</b> 간 중간 커뮤니케이션 총괄</li>
+                <li><b>Google Sheets · Excel 기반 26개 사업 통합 관리 시트</b>(일정·예산·리소스·품질) 설계 및 운영</li>
+              </ul>
+              <h4>주요 수행 프로젝트 영역</h4>
+              <ul class="chips">
+                <li>특허문서 빅데이터 검색 시스템</li>
+                <li>AI 기반 유기동물 매칭 시스템</li>
+                <li>수직 수경재배 모니터링 시스템</li>
+                <li>군용 전투장비 데이터셋 구축</li>
+                <li>전기차 배터리팩 제어 SW 고도화</li>
+                <li>아토피 피부염 판별 시스템</li>
+                <li>흉부 X-ray 분석 보조 시스템</li>
+                <li>무인점포 CCTV 도난 경고 시스템</li>
+                <li>자동 편곡 악보 DB</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 학력 · 교육 -->
+    <section class="section" id="education" aria-labelledby="education-h">
+      <div class="section-head">
+        <p class="section-kicker">Education &amp; Training</p>
+        <h2 id="education-h">학력 &amp; 교육</h2>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption>학력 및 교육 이수 내역</caption>
+          <thead>
+            <tr><th scope="col">구분</th><th scope="col">전공 · 과정</th><th scope="col">기간</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>대학(졸업)</td>
+              <td>중앙대학교 미래교육원 · 심리학과<span class="sub">학점 3.6 / 4.5</span></td>
+              <td>2021.03 ~ 2023.08</td>
+            </tr>
+            <tr>
+              <td>대학(졸업)</td>
+              <td>경민대학교 · 호텔외식서비스과<span class="sub">편입 · 학점 4.3 / 4.5</span></td>
+              <td>2017.03 ~ 2020.02</td>
+            </tr>
+            <tr>
+              <td>어학연수</td>
+              <td>IH Vancouver 어학원<span class="sub">캐나다 밴쿠버</span></td>
+              <td>2019.01 ~ 2019.04</td>
+            </tr>
+            <tr>
+              <td>교육</td>
+              <td>하이테커HR · 처음 배우는 AioT, 인공지능 개발과 적용 프로세스</td>
+              <td>2024.07 ~ 2024.08</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+  </div>
+</main>
+
+<footer>
+  <div class="wrap foot-inner">
+    <p class="foot-name">김주형<span>플랫폼 운영 · PMO · 서비스 기획</span></p>
+    <div class="foot-contact">
+      <a href="mailto:jhgeem95@gmail.com">jhgeem95@gmail.com</a>
+    </div>
+    <p class="foot-note">본 페이지는 채용 검토를 위한 개인 포트폴리오로, 검색엔진 노출을 제한하고 있습니다.</p>
+  </div>
+</footer>
+
+<script>
+(function () {
+  "use strict";
+
+  /* Theme: saved choice, else system preference */
+  var root = document.documentElement;
+  var themeBtn = document.getElementById("themeBtn");
+  var themeIcon = document.getElementById("themeIcon");
+  var sunPath = '<circle cx="12" cy="12" r="4.2"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path>';
+  var moonPath = '<path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"></path>';
+
+  function applyTheme(mode) {
+    root.setAttribute("data-theme", mode);
+    var dark = mode === "dark";
+    themeIcon.innerHTML = dark ? moonPath : sunPath;
+    themeBtn.setAttribute("aria-pressed", dark ? "true" : "false");
+    var meta = document.querySelector('meta[name="theme-color"]');
+    if (meta) meta.setAttribute("content", dark ? "#0a111d" : "#0f2340");
+  }
+
+  var saved = null;
+  try { saved = localStorage.getItem("resume-theme"); } catch (e) {}
+  var prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+  applyTheme(saved || (prefersDark ? "dark" : "light"));
+
+  themeBtn.addEventListener("click", function () {
+    var next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
+    applyTheme(next);
+    try { localStorage.setItem("resume-theme", next); } catch (e) {}
+  });
+
+  /* Print */
+  var printBtn = document.getElementById("printBtn");
+  if (printBtn) printBtn.addEventListener("click", function () { window.print(); });
+
+  /* Tabs */
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('[role="tab"]'));
+  var panels = Array.prototype.slice.call(document.querySelectorAll('[role="tabpanel"]'));
+
+  function selectTab(tab, focus) {
+    tabs.forEach(function (t) {
+      var on = t === tab;
+      t.setAttribute("aria-selected", on ? "true" : "false");
+      t.setAttribute("tabindex", on ? "0" : "-1");
+    });
+    panels.forEach(function (p) {
+      p.hidden = p.id !== tab.getAttribute("aria-controls");
+    });
+    if (focus) tab.focus();
+  }
+
+  tabs.forEach(function (tab, i) {
+    tab.addEventListener("click", function () { selectTab(tab, false); });
+    tab.addEventListener("keydown", function (e) {
+      var idx = null;
+      if (e.key === "ArrowRight" || e.key === "ArrowDown") idx = (i + 1) % tabs.length;
+      else if (e.key === "ArrowLeft" || e.key === "ArrowUp") idx = (i - 1 + tabs.length) % tabs.length;
+      else if (e.key === "Home") idx = 0;
+      else if (e.key === "End") idx = tabs.length - 1;
+      if (idx !== null) { e.preventDefault(); selectTab(tabs[idx], true); }
+    });
+  });
+
+  /* Deep link: #panel-duzon opens that tab */
+  function openFromHash() {
+    var h = window.location.hash.replace("#", "");
+    var map = { "panel-kakao": "tab-kakao", "panel-duzon": "tab-duzon", "panel-jlk": "tab-jlk" };
+    if (map[h]) {
+      var t = document.getElementById(map[h]);
+      if (t) selectTab(t, false);
+    }
+  }
+  window.addEventListener("hashchange", openFromHash);
+  openFromHash();
+
+  /* Section nav active state */
+  var links = Array.prototype.slice.call(document.querySelectorAll(".subnav a"));
+  var targets = links.map(function (a) { return document.getElementById(a.getAttribute("href").slice(1)); }).filter(Boolean);
+  if ("IntersectionObserver" in window && targets.length) {
+    var obs = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (!en.isIntersecting) return;
+        links.forEach(function (a) {
+          a.classList.toggle("is-active", a.getAttribute("href") === "#" + en.target.id);
+        });
+      });
+    }, { rootMargin: "-45% 0px -50% 0px" });
+    targets.forEach(function (t) { obs.observe(t); });
+  }
+})();
+</script>
+</body>
+</html>
